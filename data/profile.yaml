@@ -31,8 +31,8 @@ selected_impact:
     description: "Automated DISA STIG continuous compliance auditing by engineering Python pipelines parsing XCCDF (XML) benchmarks against live Qualys scans, eliminating hundreds of manual engineering audit hours across federal cloud boundaries."
   - title: "Upstream CNCF Contribution & Cloud-Native Virtualization (KubeVirt / CDI / UDS)"
     description: "Authored upstream pull request (#4340) in CNCF KubeVirt Containerized Data Importer (CDI) implementing cryptographic checksum validation for DataVolume uploads; engineered declarative `uds-vm-operator` with automated Lula OSCAL cATO continuous compliance and Zarf air-gapped packaging."
-  - title: "Cloud-Native AI Infrastructure & Air-Gapped Packaging (Lab Systems SRE)"
-    description: "Engineered Single-Node OpenShift (SNO 4.16+) and immutable Talos/eBPF Cilium platforms with PCIe VFIO GPU passthrough, NVIDIA GPU Operator, and vLLM serving, backed by Day-2 SRE operational runbooks and air-gapped Defense Unicorns Zarf/UDS/Lula OSCAL packaging."
+  - title: "Air-Gapped Cross-Domain CI/CD, Multi-Cloud EKS & AI Infrastructure (Lab Systems SRE)"
+    description: "Engineered a two-enclave `airgap-build-factory` (`k3s`, `cds-guard`, Kyverno v1.20 CEL DISA STIG/Cosign, MITRE SAF NIST 800-53 evidence, Prometheus/Grafana, offline LLM RCA), a multi-AZ AWS EKS / OpenTofu / CloudNative-PG HA platform (`enterprise-ha-platform`), and Single-Node OpenShift (SNO 4.16+) with PCIe VFIO GPU passthrough and vLLM serving."
 
 # Strategic ATS / Recruiter Keywords
 keywords:
@@ -66,6 +66,9 @@ keywords:
   - "RHCOS MachineConfigs & 1GB HugePages"
   - "DCGM & Prometheus AI Telemetry"
   - "Defense Unicorns Zarf, UDS & Lula"
+  - "Kyverno v1.20 CEL & MITRE SAF (NIST 800-53)"
+  - "Air-Gapped Cross-Domain CI/CD (CDS & K3s)"
+  - "Multi-AZ AWS EKS & CloudNative-PG PostgreSQL"
   - "Autonomous Edge Systems & Telemetry (MAVLink, ROS2, TAK/CoT)"
   - "Multi-Agent AI Orchestration & RAG Pipelines"
   - "Linux Systems (RHEL, Ubuntu, CentOS)"

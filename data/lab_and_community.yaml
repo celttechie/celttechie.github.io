@@ -22,6 +22,21 @@
     - solutions_architecture
     - cicd
   projects:
+    - id: airgap_build_factory
+      title: "Air-Gapped CI/CD & Cross-Domain Build Factory (airgap-build-factory)"
+      description: "Two-enclave (`low-side` → `high-side`) defense-grade air-gapped CI/CD and Cross-Domain Solution (CDS) reference platform on Kubernetes (`k3s`) ([GitHub](https://github.com/celttechie/airgap-build-factory)). Implements `cds-guard` cryptographic supply-chain verification (offline Cosign/OpenSSL signatures, SHA-256 manifests, CycloneDX SBOMs, Trivy zero-`CRITICAL` CVE gates, JSONL audit logs), offline `Zot` OCI registry & `pip`/Conan mirrors, **Kyverno v1.20+ CEL** DISA STIG & offline Cosign admission policies, **MITRE SAF HDF JSON / DISA `.ckl`** NIST SP 800-53 compliance evidence, Prometheus/Grafana build-velocity dashboards, and an air-gapped local-LLM RCA triage webhook (`Ollama`) with zero internet egress."
+      skills:
+        [
+          "k8s_openshift_platform",
+          "fedramp_stig",
+          "cicd",
+          "linux_systems",
+          "python",
+          "ai_rag_mlops",
+          "root_cause_diagnostics",
+          "solutions_architecture",
+        ]
+
     - id: uds_vm_operator
       title: "Cloud-Native Virtualization Operator & Upstream KubeVirt CDI Contribution (uds-vm-operator)"
       description: "Air-gap ready reference implementation and contribution-ready Kubernetes operator declaratively managing secure, NIST SP 800-53 compliant virtual machines on KubeVirt and Containerized Data Importer (CDI) within Defense Unicorns UDS environments. Authored upstream PR ([#4340](https://github.com/kubevirt/containerized-data-importer/pull/4340)) in `kubevirt/containerized-data-importer` adding cryptographic checksum validation (algorithm:hash) for DataVolume uploads ([Issue #4104](https://github.com/kubevirt/containerized-data-importer/issues/4104)). Followed a two-stage architecture prototyping reconciliation in Python (`kopf`) before compiling a high-performance Go operator (`controller-runtime`) and CLI (`uds-vmctl`), packaged as an offline Zarf bundle with continuous compliance validation via Lula (OSCAL)."
@@ -34,6 +49,26 @@
           "cicd",
           "solutions_architecture",
         ]
+
+    - id: enterprise_ha_platform
+      title: "Multi-Cloud High-Availability Kubernetes Platform (enterprise-ha-platform)"
+      description: "Three-tier decoupled **OpenTofu** IaC and GitOps Kubernetes platform targeting **Multi-AZ AWS EKS** (IRSA / Pod Identity, AWS EBS CSI, Spot cost guardrails), **GCP GKE** (Workload Identity), and a 6-node local KVM/Libvirt cluster with Longhorn ([GitHub](https://github.com/celttechie/enterprise-ha-platform)). Delivers automated **CloudNative-PG** HA PostgreSQL failover, **KEDA + HPA** event-driven autoscaling, Prometheus/Grafana observability, `gitleaks` CI security gates, and automated zero-downtime chaos recovery drills."
+      skills:
+        [
+          "k8s_openshift_platform",
+          "ha_clustering",
+          "databases",
+          "linux_systems",
+          "cicd",
+          "solutions_architecture",
+          "root_cause_diagnostics",
+        ]
+
+    - id: tactical_edge_gateway
+      title: "Tactical Edge Telemetry Gateway (tactical-edge-gateway)"
+      description: "Architected an air-gapped telemetry translation and operator situational awareness gateway bridging autonomous robotics protocols (**MAVLink and ROS2/DDS**) to military C2 (**Cursor on Target / TAK Server**) over contested DDIL links ([GitHub](https://github.com/celttechie/tactical-edge-gateway)). Authored Architecture Decision Records (ADRs) and threat models, packaging services as zero-egress **Zarf OCI artifacts** with signed **Cross-Domain (CDS)** supply-chain bundles, **Kyverno v1.20+ CEL** DISA STIG & offline Cosign compliance policies, and automated **MITRE SAF** (HDF JSON / DISA `.ckl`) NIST SP 800-53 evidence generation."
+      skills:
+        ["fedramp_stig", "linux_systems", "python", "solutions_architecture", "cicd"]
 
     - id: kubevirt_dev_platform
       title: "Cloud-Native Virtualization Dev & Test Platform (kubevirt-dev-platform)"
@@ -69,12 +104,6 @@
           "ha_clustering",
           "root_cause_diagnostics",
         ]
-
-    - id: tactical_edge_gateway
-      title: "Tactical Edge Telemetry Gateway (tactical-edge-gateway)"
-      description: "Architected an air-gapped telemetry translation and operator situational awareness gateway bridging autonomous robotics protocols (**MAVLink and ROS2/DDS**) to military C2 (**Cursor on Target / TAK Server**) over contested DDIL links. Authored Architecture Decision Records (ADRs) and threat models, packaging services as zero-egress, zero-dependency **Zarf OCI artifacts** with automated **GitHub Actions CI/CD** and continuous **Lula (OSCAL)** compliance validation."
-      skills:
-        ["fedramp_stig", "linux_systems", "python", "solutions_architecture", "cicd"]
 
     - id: tactical_edge_sdn
       title: "Tactical Edge Software-Defined Networking (tactical-edge-sdn)"

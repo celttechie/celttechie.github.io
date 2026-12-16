@@ -25,10 +25,10 @@
 
     Authored upstream pull request (#4340) in CNCF KubeVirt Containerized Data Importer (CDI) implementing cryptographic checksum validation for DataVolume uploads; engineered declarative `uds-vm-operator` with automated Lula OSCAL cATO continuous compliance and Zarf air-gapped packaging.
 
--   **Cloud-Native AI Infrastructure & Air-Gapped Packaging (Lab Systems SRE)**
+-   **Air-Gapped Cross-Domain CI/CD, Multi-Cloud EKS & AI Infrastructure (Lab Systems SRE)**
 
     ---
 
-    Engineered Single-Node OpenShift (SNO 4.16+) and immutable Talos/eBPF Cilium platforms with PCIe VFIO GPU passthrough, NVIDIA GPU Operator, and vLLM serving, backed by Day-2 SRE operational runbooks and air-gapped Defense Unicorns Zarf/UDS/Lula OSCAL packaging.
+    Engineered a two-enclave `airgap-build-factory` (`k3s`, `cds-guard`, Kyverno v1.20 CEL DISA STIG/Cosign, MITRE SAF NIST 800-53 evidence, Prometheus/Grafana, offline LLM RCA), a multi-AZ AWS EKS / OpenTofu / CloudNative-PG HA platform (`enterprise-ha-platform`), and Single-Node OpenShift (SNO 4.16+) with PCIe VFIO GPU passthrough and vLLM serving.
 
 </div>
