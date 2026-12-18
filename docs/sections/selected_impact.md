@@ -23,12 +23,12 @@
 
     ---
 
-    Authored upstream pull request (#4340) in CNCF KubeVirt Containerized Data Importer (CDI) implementing cryptographic checksum validation for DataVolume uploads; engineered declarative `uds-vm-operator` with automated Lula OSCAL cATO continuous compliance and Zarf air-gapped packaging.
+    Authored upstream pull request (#4340) in CNCF KubeVirt Containerized Data Importer (CDI) implementing cryptographic checksum validation for DataVolume uploads; engineered declarative Go `controller-runtime` `uds-vm-operator` (`v0.6.0-sec`, rolling VM pools, Prometheus SLO telemetry / `uds-vmctl` CLI, Trivy zero-`HIGH`/`CRITICAL` distroless hardening) with automated Lula OSCAL cATO continuous compliance and Zarf air-gapped packaging.
 
 -   **Air-Gapped Cross-Domain CI/CD, Multi-Cloud EKS & AI Infrastructure (Lab Systems SRE)**
 
     ---
 
-    Engineered a two-enclave `airgap-build-factory` (`k3s`, `cds-guard`, Kyverno v1.20 CEL DISA STIG/Cosign, MITRE SAF NIST 800-53 evidence, Prometheus/Grafana, offline LLM RCA), a multi-AZ AWS EKS / OpenTofu / CloudNative-PG HA platform (`enterprise-ha-platform`), and Single-Node OpenShift (SNO 4.16+) with PCIe VFIO GPU passthrough and vLLM serving.
+    Engineered a two-enclave `airgap-build-factory` (`k3s`, `cds-guard`, Kyverno v1.20 CEL DISA STIG/Cosign, MITRE SAF NIST 800-53 evidence, Prometheus/Grafana, offline LLM RCA), a multi-cloud OpenTofu/Crossplane/Argo CD GitOps HA platform (`enterprise-ha-platform` with Gateway API, CloudNative-PG, KEDA autoscaling, and zero-5xx k6 chaos drills), and Single-Node OpenShift (SNO 4.16+) with PCIe VFIO GPU passthrough and vLLM serving.
 
 </div>
